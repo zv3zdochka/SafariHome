@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleExecutable</key><string>SafariHome</string>
+  <key>CFBundleIconFile</key><string>SafariHome.icns</string>
+  <key>CFBundleName</key><string>SafariHome</string>
+  <key>CFBundleIdentifier</key><string>local.zv3zdochka.SafariHome</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>1.0.3</string>
+  <key>CFBundleVersion</key><string>4</string>
+  <key>LSMinimumSystemVersion</key><string>14.0</string>
+  <key>LSUIElement</key><true/>
+  <key>NSAccessibilityUsageDescription</key><string>SafariHome selects the ungrouped tabs in your current Safari window before forwarding an external link to Safari.</string>
+  <key>CFBundleURLTypes</key>
+  <array><dict>
+    <key>CFBundleTypeRole</key><string>Viewer</string>
+    <key>CFBundleURLName</key><string>Web URL</string>
+    <key>CFBundleURLSchemes</key><array><string>http</string><string>https</string></array>
+  </dict></array>
+  <key>CFBundleDocumentTypes</key>
+  <array><dict>
+    <key>CFBundleTypeRole</key><string>Viewer</string>
+    <key>LSHandlerRank</key><string>Alternate</string>
+    <key>LSItemContentTypes</key><array><string>public.html</string></array>
+  </dict></array>
+</dict>
+</plist>

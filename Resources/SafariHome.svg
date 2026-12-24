@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>SafariHome</title>
+  <defs>
+    <linearGradient id="tile" x2=".28" y2="1">
+      <stop stop-color="#6ce6da"/><stop offset=".45" stop-color="#12a8bf"/><stop offset="1" stop-color="#04618e"/>
+    </linearGradient>
+    <linearGradient id="face" x1=".2" y1="0" x2=".8" y2="1">
+      <stop stop-color="#1194b2"/><stop offset="1" stop-color="#073b68"/>
+    </linearGradient>
+    <linearGradient id="needle" x1=".4" y1="0" x2=".65" y2="1">
+      <stop stop-color="#ffac69"/><stop offset="1" stop-color="#ff5c46"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+  <rect x="104" y="122" width="816" height="816" rx="188" fill="#001b31" opacity=".27" filter="url(#shadow)"/>
+  <rect x="100" y="100" width="824" height="824" rx="188" fill="url(#tile)" stroke="#ffffff" stroke-opacity=".4" stroke-width="8"/>
+  <circle cx="512" cy="534" r="342" fill="#003858" opacity=".4" filter="url(#shadow)"/>
+  <circle cx="512" cy="512" r="339" fill="url(#face)" stroke="#edfffe" stroke-width="27"/>
+  <circle cx="512" cy="512" r="289" fill="none" stroke="#a9f5ff" stroke-width="26" stroke-dasharray="5 23.373" opacity=".7"/>
+  <path d="M512 218v36m0 516v36M218 512h36m516 0h36" stroke="#fff" stroke-width="14" stroke-linecap="round"/>
+  <path d="M313 495 486 339Q512 315 538 339L711 495Q734 514 715 537Q698 555 677 539L673 536V655Q673 692 636 692H388Q351 692 351 655V536L347 539Q326 555 309 537Q290 514 313 495Z" fill="#f3ffff"/>
+  <path d="M466 482 598 414 558 560Z" fill="url(#needle)"/>
+  <path d="M426 628 558 560 466 482Z" fill="#05456e"/>
+  <path d="M426 628 466 482 512 521Z" fill="#177e9a"/>
+  <path d="M512 521 598 414 558 560Z" fill="#ff5643"/>
+</svg>
